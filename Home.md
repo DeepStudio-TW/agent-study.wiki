@@ -7,6 +7,8 @@ Welcome to the agent-study wiki!
 ## 實作項目
 
 
+## 參考架構
+來自openai 的工程師寫的文章[LLM Powered Autonomous Agents](https://lilianweng.github.io/posts/2023-06-23-agent/)
 
 
 
