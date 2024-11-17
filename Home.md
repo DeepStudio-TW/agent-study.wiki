@@ -1,5 +1,33 @@
 # LLM Agent 技術研究X實作
 Welcome to the agent-study wiki!
 
+## 論文參考
 
+
+## 實作項目
+
+
+
+
+
+## Reference and Study
+1. Memory Caching 
+* [github: mem0](https://github.com/mem0ai/mem0)
+* [github: GPTCache](https://github.com/zilliztech/GPTCache)
+* [LangChain Caching](https://python.langchain.com/v0.1/docs/modules/model_io/llms/llm_caching/)
+* [what is Memory?](https://langchain-ai.github.io/langgraph/concepts/memory/)
+        - repo: https://github.com/langchain-ai/memory-template.git
+2. VectorStory 
+* [github: faiss](https://github.com/facebookresearch/faiss)
+* [Milvus](https://milvus.io)
+* [chroma](https://www.evanlin.com/advanced-retrieval-for-ai-with-chroma-note/)
+3. LangGraph
+* [使用LangGraph 控制流程](https://medium.com/財務金融資料科學/金融科技-如何用llm撰寫高品質的文章-3-使用langgraph打造素材選擇與審稿的流程-6452d4bfacd9)
+* [github: human in the loop](https://github.com/langchain-ai/langgraph/tree/main/examples/human_in_the_loop)
+* [github: agent executor](https://github.com/langchain-ai/langgraph/tree/main/examples/agent_executor)
+* [Plan-and-Execute Agents](https://blog.langchain.dev/planning-agents/)
+* https://langchain-ai.github.io/langgraph/tutorials/customer-support/customer-support/
+* https://langchain-ai.github.io/langgraph/tutorials/multi_agent/multi-agent-collaboration/
+4. Blog
+* 
 
