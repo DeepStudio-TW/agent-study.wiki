@@ -38,3 +38,7 @@ Welcome to the agent-study wiki!
 *  Berkeley RDI [CS294/194-196 Large Language Model Agents](https://rdi.berkeley.edu/llm-agents/f24)
    * [LLM Agents MOOC](https://www.youtube.com/playlist?list=PLS01nW3RtgopsNLeM936V4TNSsvvVglLc)
 * [LLM Agents](https://www.youtube.com/playlist?list=PLF9MB5-iSvcup5TC1lG8AS7snmgMpP9Lc)
+6. Github Awesome LLM Agent
+* [Awesome LLM-Powered Agent](https://github.com/hyp1231/awesome-llm-powered-agent?tab=readme-ov-file)
+* [LLM-Agents-Papers](https://github.com/AGI-Edgerunners/LLM-Agents-Papers)
+* [LLM Agents Papers](https://github.com/zjunlp/LLMAgentPapers)
