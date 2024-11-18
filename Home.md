@@ -31,5 +31,10 @@ Welcome to the agent-study wiki!
 * https://langchain-ai.github.io/langgraph/tutorials/customer-support/customer-support/
 * https://langchain-ai.github.io/langgraph/tutorials/multi_agent/multi-agent-collaboration/
 4. Blog
-* 
-
+* Arize [Agent Architectures](https://arize.com/blog-course/llm-agent-how-to-set-up/agent-architecture/)
+* AWS [What are AI Agents?](https://aws.amazon.com/what-is/ai-agents/?nc1=h_ls)
+* Aparna Dhinakaran [Choosing Between LLM Agent Frameworks](https://towardsdatascience.com/choosing-between-llm-agent-frameworks-69019493b259)
+5. Course
+*  Berkeley RDI [CS294/194-196 Large Language Model Agents](https://rdi.berkeley.edu/llm-agents/f24)
+   * [LLM Agents MOOC](https://www.youtube.com/playlist?list=PLS01nW3RtgopsNLeM936V4TNSsvvVglLc)
+* [LLM Agents](https://www.youtube.com/playlist?list=PLF9MB5-iSvcup5TC1lG8AS7snmgMpP9Lc)
