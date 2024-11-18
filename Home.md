@@ -24,7 +24,6 @@ Welcome to the agent-study wiki!
 * [Milvus](https://milvus.io)
 * [chroma](https://www.evanlin.com/advanced-retrieval-for-ai-with-chroma-note/)
 3. LangGraph
-* [LangChain 提供的 LangGraph 教學課程](https://academy.langchain.com/courses/intro-to-langgraph)
 * [使用LangGraph 控制流程](https://medium.com/財務金融資料科學/金融科技-如何用llm撰寫高品質的文章-3-使用langgraph打造素材選擇與審稿的流程-6452d4bfacd9)
 * [github: human in the loop](https://github.com/langchain-ai/langgraph/tree/main/examples/human_in_the_loop)
 * [github: agent executor](https://github.com/langchain-ai/langgraph/tree/main/examples/agent_executor)
@@ -38,8 +37,10 @@ Welcome to the agent-study wiki!
 5. Course
 *  Berkeley RDI [CS294/194-196 Large Language Model Agents](https://rdi.berkeley.edu/llm-agents/f24)
    * [LLM Agents MOOC](https://www.youtube.com/playlist?list=PLS01nW3RtgopsNLeM936V4TNSsvvVglLc)
+* [LangGraph](https://academy.langchain.com/courses/intro-to-langgraph) teaching courses provided by LangChain
+6. YouTube
 * [LLM Agents](https://www.youtube.com/playlist?list=PLF9MB5-iSvcup5TC1lG8AS7snmgMpP9Lc)
-6. Github Awesome LLM Agent
+7. Github Awesome LLM Agent
 * [Awesome LLM-Powered Agent](https://github.com/hyp1231/awesome-llm-powered-agent?tab=readme-ov-file)
 * AGI-Edgerunners [LLM-Agents-Papers](https://github.com/AGI-Edgerunners/LLM-Agents-Papers)
 * Zjunlp [LLM Agents Papers](https://github.com/zjunlp/LLMAgentPapers)
