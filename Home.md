@@ -1,6 +1,54 @@
 # LLM Agent 技術研究X實作
 Welcome to the agent-study wiki!
 
+我目前開了GPU LLM server，大家可以使用以下範例code 來實作，採用openai 介面，資源只給本團隊，URL勿外傳
+
+
+```python 
+# response version
+from openai import OpenAI
+url = 'http://202.5.255.36:5003/v1'
+client = OpenAI(
+    base_url=url,
+    api_key='deepstudio'
+)
+
+response = client.chat.completions.create(
+  model="meta-llama/Llama-3.1-8B-Instruct",
+  messages=[
+    {"role": "system", "content": "You are a finacial expert."},
+    {"role": "user", "content": "我該如何制定我的財務計劃？"}
+  ],
+  stream=False
+)
+print(response.choices[0].message.content)
+```
+
+
+```python
+# streaming version 
+from openai import OpenAI
+url = 'http://202.5.255.36:5003/v1'
+client = OpenAI(
+    base_url=url,
+    api_key='deepstudio'
+)
+
+stream = client.chat.completions.create(
+  model="meta-llama/Llama-3.1-8B-Instruct",
+  messages=[
+    {"role": "system", "content": "You are a finacial expert."},
+    {"role": "user", "content": "我該如何制定我的財務計劃？"}
+  ],
+  stream=True
+)
+
+for chunk in stream:
+  print(chunk.choices[0].delta.content, end='')
+```
+
+
+
 ## 論文參考
 
 
