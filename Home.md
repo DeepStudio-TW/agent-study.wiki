@@ -7,10 +7,10 @@ Welcome to the agent-study wiki!
 ```python 
 # response version
 from openai import OpenAI
-url = 'http://202.5.255.36:5003/v1'
+url = 'http://seanlintalk.com:5003/v1'
 client = OpenAI(
     base_url=url,
-    api_key='deepstudio'
+    api_key='****'
 )
 
 response = client.chat.completions.create(
@@ -28,10 +28,10 @@ print(response.choices[0].message.content)
 ```python
 # streaming version 
 from openai import OpenAI
-url = 'http://202.5.255.36:5003/v1'
+url = 'http://seanlintalk.com:5003/v1'
 client = OpenAI(
     base_url=url,
-    api_key='deepstudio'
+    api_key='****'
 )
 
 stream = client.chat.completions.create(
